@@ -1,6 +1,6 @@
 {
 	"$schema": "./node_modules/wrangler/config-schema.json",
-	"name": "web-b",
+	"name": "web-25b",
 	"compatibility_date": "2025-12-29",
 	"compatibility_flags": [
 		"nodejs_als"
